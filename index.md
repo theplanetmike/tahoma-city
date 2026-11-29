@@ -4,7 +4,7 @@ title: Tahoma City Launcher privacy policy
 
 # Tahoma City Launcher privacy policy
 
-*Effective [DATE YOU PUBLISH THIS]*
+*Effective November 29, 2026*
 
 Tahoma City Launcher is a home screen for Android phones where your apps are buildings in a city in front of Mount Tahoma. This policy explains what information the app uses, why, and where it goes.
 
@@ -92,7 +92,7 @@ You can turn any of these off at any time in Android's settings. The app asks fo
 
 ## Children
 
-The app isn't directed at children under 13, and doesn't knowingly collect information from anyone.
+The app isn't directed at children under 13, and doesn't knowingly collect information from anyone. It may appeal to children under 13 due to its animated look, bright colors, engaging interaction, and playful animations.
 
 ## Security
 
@@ -104,4 +104,4 @@ If this policy changes, the new version will be posted here with a new effective
 
 ## Contact
 
-Questions about this policy: [YOUR CONTACT EMAIL]
+Questions about this policy: theplanetmike@gmail.com
