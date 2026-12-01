@@ -4,7 +4,7 @@ title: Tahoma City Launcher privacy policy
 
 # Tahoma City Launcher privacy policy
 
-*Effective November 29, 2026*
+*Effective November 30, 2026*
 
 Tahoma City Launcher is a home screen for Android phones where your apps are buildings in a city in front of Mount Tahoma. This policy explains what information the app uses, why, and where it goes.
 
@@ -17,6 +17,8 @@ Each of these is optional unless noted. If you don't allow one, the rest of the 
 ### Your apps (always)
 
 The app reads the list of apps installed on your phone, using Android's launcher service, to draw each one as a building. It keeps a copy of that list on your phone so the city appears quickly. The copy isn't backed up or sent anywhere.
+
+If you've installed any icon packs, the app finds them so you can choose one in Settings. With one chosen, it reads that pack's icons from your phone to draw on the buildings. It saves which pack you chose, and nothing about the pack is sent anywhere.
 
 ### Time spent in apps (Usage access, optional)
 
@@ -78,7 +80,7 @@ If you've allowed your phone to share usage and diagnostics with app developers,
 
 | Permission | Used for |
 |---|---|
-| Query installed apps (launcher service) | Drawing your apps as buildings |
+| Query installed apps (launcher service) | Drawing your apps as buildings, and finding your icon packs |
 | Usage access | Building heights from time spent in apps |
 | Contacts | Your contacts as the people on the street |
 | Calendar | Upcoming events on the blimp |
