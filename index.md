@@ -4,7 +4,7 @@ title: Tahoma City Launcher privacy policy
 
 # Tahoma City Launcher privacy policy
 
-*Effective November 30, 2026*
+*Effective December 12, 2026*
 
 Tahoma City Launcher is a home screen for Android phones where your apps are buildings in a city in front of Mount Tahoma. This policy explains what information the app uses, why, and where it goes.
 
@@ -22,7 +22,7 @@ If you've installed any icon packs, the app finds them so you can choose one in 
 
 ### Time spent in apps (Usage access, optional)
 
-With Usage access, the app reads how many minutes you've spent in each app over the past year, so the apps you use most become the tallest buildings. This is read into memory on your phone and is never saved or sent anywhere. Without it, building heights are made up.
+With Usage access, the app reads how many minutes you've spent in each app over the past year, and how many times you opened each app in the history your phone keeps (about the past week or so), so the apps you use most become the tallest buildings. This is read into memory on your phone and is never saved or sent anywhere, and the app keeps no count of its own. Without it, building heights are made up.
 
 ### Contacts (optional)
 
@@ -56,6 +56,10 @@ With location access, the sky over the city matches the weather where you are:
 
 When you tap the newsstand and search, what you type is sent to [DuckDuckGo](https://duckduckgo.com), and the results open in the app's own browser. DuckDuckGo's [privacy policy](https://duckduckgo.com/privacy) applies to your searches and to the pages you visit. Like any browser, the in-app browser keeps its own cookies and site data on your phone.
 
+### Turning off the screen (Accessibility, optional)
+
+If you switch on "Tahoma City screen lock" in Android's Accessibility settings, pushing up on a blue mailbox turns off the screen, as the power button does. The app uses this only to turn off the screen: it can't see what's on your screen or what you type, and it receives nothing from Android through it.
+
 ### Other things read on your phone
 
 - **Your country**, from your mobile network, SIM card, or phone's region setting, so the post office flies your country's flag.
@@ -81,20 +85,21 @@ If you've allowed your phone to share usage and diagnostics with app developers,
 | Permission | Used for |
 |---|---|
 | Query installed apps (launcher service) | Drawing your apps as buildings, and finding your icon packs |
-| Usage access | Building heights from time spent in apps |
+| Usage access | Building heights from time spent in apps and how often they're opened |
 | Contacts | Your contacts as the people on the street |
 | Calendar | Upcoming events on the blimp |
 | Notification access | Roof lights, the town talk, and what's playing |
 | Approximate location | The local weather, air quality, and northern lights |
 | Internet | Weather, air quality, the aurora map, and web search |
 | Request to uninstall apps | The Uninstall button on a building's menu (Android asks you to confirm) |
-| Expand the status bar | Tapping a mailbox opens your notifications |
+| Expand the status bar | Tapping a mailbox, or pulling down on the sky, opens your notifications |
+| Accessibility service (Tahoma City screen lock) | Pushing up on a mailbox turns off the screen |
 
 You can turn any of these off at any time in Android's settings. The app asks for each one on its own card, explaining what it's for, and each card has "Not now".
 
 ## Children
 
-The app isn't directed at children under 13, and doesn't knowingly collect information from anyone. It may appeal to children under 13 due to its animated look, bright colors, engaging interaction, and playful animations.
+The app isn't directed at children under 13, and doesn't knowingly collect information from anyone.
 
 ## Security
 
