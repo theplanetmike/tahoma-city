@@ -4,11 +4,11 @@ title: Tahoma City Launcher privacy policy
 
 # Tahoma City Launcher privacy policy
 
-*Effective December 12, 2026*
+*Effective December 26, 2026*
 
 Tahoma City Launcher is a home screen for Android phones where your apps are buildings in a city in front of Mount Tahoma. This policy explains what information the app uses, why, and where it goes.
 
-**The short version:** almost everything the app uses stays on your phone. The only information that leaves it is your approximate location, sent to a weather service for the forecast and air quality, and anything you type into the newsstand's web search, which goes to DuckDuckGo. The app has no accounts, no ads, and no analytics, and the developer never receives your information.
+**The short version:** almost everything the app uses stays on your phone. The only information that leaves it is your approximate location, sent to weather services for the forecast, air quality, and (in the US) the nearest weather station's report, and anything you type into the newsstand's web search, which goes to DuckDuckGo. The app has no accounts, no ads, and no analytics, and the developer never receives your information.
 
 ## What the app uses, and why
 
@@ -49,16 +49,17 @@ With location access, the sky over the city matches the weather where you are:
 
 - The app uses only your **approximate** location, and rounds it on your phone to about 2 km.
 - That rounded location is sent to [Open-Meteo](https://open-meteo.com) about every half hour while the city is on screen, to get the weather forecast and air quality. Open-Meteo's [terms and privacy policy](https://open-meteo.com/en/terms) apply to those requests.
+- In the US, the same rounded location is also sent to the [National Weather Service](https://www.weather.gov) (part of NOAA) about every 10 minutes while the city is on screen, to find the nearest weather stations and get the latest report from one, so the sky shows the weather as it is now. The list of nearby stations is kept on your phone for a day. It isn't backed up.
 - The forecast, including the rounded location it was for, is kept on your phone so the sky is right when you come back. It isn't backed up.
-- For the northern and southern lights, the app downloads the National Oceanic and Atmospheric Administration's (NOAA) aurora map of the whole globe and looks up your location in it on your phone. Your location is **not** sent to NOAA.
+- For the northern and southern lights, the app downloads the National Oceanic and Atmospheric Administration's (NOAA) aurora map of the whole globe and looks up your location in it on your phone. Your location is **not** sent for the aurora.
 
 ### Web search (only when you use it)
 
 When you tap the newsstand and search, what you type is sent to [DuckDuckGo](https://duckduckgo.com), and the results open in the app's own browser. DuckDuckGo's [privacy policy](https://duckduckgo.com/privacy) applies to your searches and to the pages you visit. Like any browser, the in-app browser keeps its own cookies and site data on your phone.
 
-### Turning off the screen (Accessibility, optional)
+### Screen off and notifications (Accessibility, optional)
 
-If you switch on "Tahoma City screen lock" in Android's Accessibility settings, pushing up on a blue mailbox turns off the screen, as the power button does. The app uses this only to turn off the screen: it can't see what's on your screen or what you type, and it receives nothing from Android through it.
+Screen off and notifications accessibility is a feature for anyone who finds the side button or the top of the screen hard to reach, for example one-handed or with a weak grip. If you switch on "Tahoma City screen off and notifications accessibility" in Android's Accessibility settings, pushing up on a blue mailbox turns off the screen, as the power button does, and tapping one opens your notifications. The app uses it only for those two things: it can't see what's on your screen or what you type, and it receives nothing from Android through it.
 
 ### Other things read on your phone
 
@@ -90,10 +91,10 @@ If you've allowed your phone to share usage and diagnostics with app developers,
 | Calendar | Upcoming events on the blimp |
 | Notification access | Roof lights, the town talk, and what's playing |
 | Approximate location | The local weather, air quality, and northern lights |
-| Internet | Weather, air quality, the aurora map, and web search |
+| Internet | Weather, air quality, weather station reports, the aurora map, and web search |
 | Request to uninstall apps | The Uninstall button on a building's menu (Android asks you to confirm) |
 | Expand the status bar | Tapping a mailbox, or pulling down on the sky, opens your notifications |
-| Accessibility service (Tahoma City screen lock) | Pushing up on a mailbox turns off the screen |
+| Accessibility service (Tahoma City screen off and notifications accessibility) | Pushing up on a mailbox turns off the screen; tapping one opens your notifications |
 
 You can turn any of these off at any time in Android's settings. The app asks for each one on its own card, explaining what it's for, and each card has "Not now".
 
@@ -103,7 +104,7 @@ The app isn't directed at children under 13, and doesn't knowingly collect infor
 
 ## Security
 
-Requests to Open-Meteo, NOAA, and DuckDuckGo use encrypted connections (HTTPS).
+Requests to Open-Meteo, NOAA (including the National Weather Service), and DuckDuckGo use encrypted connections (HTTPS).
 
 ## Changes
 
